@@ -34,5 +34,11 @@ Book List
 {% endfor %}
 
 </table>
+<hr>
+{% for obj in books %}
+    ID: {{obj.id}}, Title: {{obj.title}}
+    <hr>
+{% endfor %}
+
 
 {% endblock content %}
